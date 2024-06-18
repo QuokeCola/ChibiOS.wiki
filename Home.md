@@ -1,5 +1,3 @@
-# Hello!
-
 Welcome to the ChibiOS wiki! This is a forked branch from ChibiOS. In this branch, we moved our building system to CMake and add some support for [Robomaster](www.robomaster.com) hardwares.
 
 The IDE we are using is CLion, a IDE developed by Jetbrains. We also uploaded the IDE configuration to this branch for the ease-of-use. However, other IDEs such as vscode should also be supported.
